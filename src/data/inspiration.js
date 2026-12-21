@@ -3,6 +3,12 @@
 
 const inspiration = [
   {
+    title: 'Notes on Managing ADHD - Fernando Borretti',
+    url: 'https://borretti.me/article/notes-on-managing-adhd/',
+    type: 'blog',
+    month: '2026-12',
+  },
+  {
     title: 'Karl Marx and Why Societies Stop Growing - Peter D\'Autry',
     url: 'https://medium.com/philosophytoday/karl-marx-and-why-societies-stop-growing-1cd169509667',
     type: 'blog',
